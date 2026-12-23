@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bureau à distance avec Windows 11 Famille : que faire ?</title>
+<meta name="description" content="Windows Famille ne peut pas être contrôlé par le Bureau à distance. Pourquoi l’option manque, comment vérifier votre édition, et quatre solutions sûres.">
+<link rel="canonical" href="https://remotecursor.net/guides/bureau-a-distance-windows-11-famille.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="RemoteCursor">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bureau à distance avec Windows 11 Famille : que faire ?">
+<meta property="og:description" content="Windows Famille ne peut pas être contrôlé par le Bureau à distance. Pourquoi l’option manque, comment vérifier votre édition, et quatre solutions sûres.">
+<meta property="og:url" content="https://remotecursor.net/guides/bureau-a-distance-windows-11-famille.html">
+<meta property="og:image" content="https://remotecursor.net/images/remotecursor.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prenez la main sur un autre PC du réseau : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://remotecursor.net/guides/bureau-a-distance-windows-11-famille.html#page",
+   "url": "https://remotecursor.net/guides/bureau-a-distance-windows-11-famille.html",
+   "name": "Bureau à distance avec Windows 11 Famille : que faire ?",
+   "description": "Windows Famille ne peut pas être contrôlé par le Bureau à distance. Pourquoi l'option manque, comment vérifier votre édition, et quatre solutions sûres.",
+   "inLanguage": "fr",
+   "isPartOf": {
+    "@id": "https://remotecursor.net/#site"
+   },
+   "dateModified": "2026-12-23",
+   "headline": "Bureau à distance avec Windows 11 Famille",
+   "datePublished": "2026-12-23",
+   "author": {
+    "@id": "https://remotecursor.net/#editeur"
+   },
+   "publisher": {
+    "@id": "https://remotecursor.net/#editeur"
+   },
+   "mainEntityOfPage": "https://remotecursor.net/guides/bureau-a-distance-windows-11-famille.html",
+   "image": [
+    "https://remotecursor.net/images/accord-clair.webp"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Accueil",
+     "item": "https://remotecursor.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://remotecursor.net/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Bureau à distance et Windows 11 Famille",
+     "item": "https://remotecursor.net/guides/bureau-a-distance-windows-11-famille.html"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://remotecursor.net/#site",
+   "name": "RemoteCursor",
+   "url": "https://remotecursor.net/",
+   "inLanguage": "fr",
+   "publisher": {
+    "@id": "https://remotecursor.net/#editeur"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://remotecursor.net/#editeur",
+   "name": "NathaInteractive",
+   "url": "https://remotecursor.net/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://remotecursor.net/images/remotecursor-icone.png",
+    "width": 512,
+    "height": 512
+   }
+  }
+ ]
+}
+</script>
+<meta name="theme-color" content="#1f6fb5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#123e66" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+/* The whole site. build.py copies this into every page: there is nothing else to load.
+   One blue, that of the icon, on white. The fonts are those of the visitor's system. */
+
+:root {
+    color-scheme: light dark;
+    --paper: #ffffff;
+    --ink: #16222e;
+    --muted: #536170;
+    --line: #d9e0e7;
+    --tint: #eef4fa;
+    --field: #1f6fb5;
+    --brand: #1f6fb5;
+    --brand-over: #185b96;
+    --link: #175e9c;
+    --edge: rgb(16 32 48 / .14);
+    --shade: 0 24px 60px -28px rgb(16 32 48 / .45);
+    --metal: #7a848e;
+    --bezel: #14212d;
+    --stop: #c42b1c;
+    --text: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "Cascadia Mono", Consolas, ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --paper: #11171d;
+        --ink: #e9eef3;
+        --muted: #a5b1bd;
+        --line: #2b3641;
+        --tint: #18212a;
+        --field: #123e66;
+        --brand: #2574ba;
+        --brand-over: #2f83cc;
+        --link: #7cb8ef;
+        --edge: rgb(255 255 255 / .16);
+        --shade: 0 24px 60px -28px rgb(0 0 0 / .8);
+        --bezel: #05090d;
+    }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.65 var(--text); overflow-wrap: break-word; }
+h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 4.4vw, 3.25rem); line-height: 1.1; letter-spacing: -.018em; }
+h2 { font-size: clamp(1.6rem, 3.1vw, 2.35rem); line-height: 1.17; letter-spacing: -.012em; }
+h3 { font-size: 1.2rem; line-height: 1.35; }
+p, ul, ol, dl, figure, table { margin: 0; }
+p { text-wrap: pretty; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, summary { font: inherit; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+.field :focus-visible, .top-field :focus-visible { outline-color: #fff; }
+.wrap { width: min(1160px, 100% - 2 * clamp(20px, 5vw, 48px)); margin-inline: auto; }
+.skip { position: absolute; left: 12px; top: -80px; z-index: 9; padding: 10px 16px; background: #fff; color: #123e66; }
+.skip:focus { top: 12px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[hidden] { display: none !important; }
+
+/* ------------------------------------------------------------- Buttons */
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 22px; border: 1px solid transparent; border-radius: 5px;
+    background: var(--brand); color: #fff; font-weight: 600; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--brand-over); }
+.btn.light { background: #fff; color: #123e66; }
+.btn.light:hover { background: #e4eef8; }
+.btn.small { min-height: 40px; padding: 6px 16px; font-size: .9375rem; }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.get + .fine { margin-top: 14px; }
+.fine { font-size: .9375rem; line-height: 1.55; color: var(--muted); }
+.field a:not(.btn), .field .fine { color: #fff; }
+
+/* -------------------------------------------------------- Top and foot */
+
+.top { border-bottom: 1px solid var(--line); }
+.top-field { background: var(--field); border: 0; color: #fff; }
+.top .wrap { display: flex; align-items: center; gap: 28px; min-height: 68px; }
+.logo { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-right: auto; font: 600 1.1875rem/1 var(--display); color: inherit; text-decoration: none; }
+.logo svg { width: 30px; height: 30px; }
+.top-field .logo .glass { fill: #fff; }
+.top-field .logo .arrow { fill: var(--field); stroke: none; }
+.top-field .logo .metal { fill: #c9d8e6; }
+.nav { display: flex; gap: 4px; }
+.nav a { display: flex; align-items: center; min-height: 44px; padding: 0 11px; font-size: .9688rem; color: inherit; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.nav a[aria-current] { font-weight: 600; text-decoration: underline; text-underline-offset: .45em; text-decoration-thickness: 2px; }
+.menu { display: none; }
+.menu summary { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; border: 1px solid currentColor; border-radius: 5px; font-weight: 600; font-size: .9688rem; list-style: none; cursor: pointer; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary::before { content: ""; width: 16px; height: 10px; border-block: 2px solid; }
+@media (max-width: 1020px) {
+    .top .wrap { position: relative; min-height: 64px; }
+    .top > .wrap > .nav, .top > .wrap > .btn { display: none; }
+    .menu { display: block; }
+    .menu .nav { position: absolute; z-index: 5; inset: calc(100% - 4px) 0 auto; flex-direction: column; gap: 0; padding: 8px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shade); }
+    .menu .nav a { min-height: 48px; padding: 0 14px; font-size: 1.0625rem; }
+    .menu .nav .btn { margin-top: 8px; color: #fff; }
+}
+
+.foot { border-top: 1px solid var(--line); padding-block: 56px 40px; font-size: .9688rem; }
+.foot-cols { display: grid; grid-template-columns: repeat(12, 1fr); gap: 36px 24px; }
+.foot-cols > div { grid-column: span 3; }
+.foot-cols > .wide { grid-column: span 6; }
+.foot-cols > .wide ul { columns: 2; column-gap: 24px; }
+.foot h2 { margin-bottom: 10px; font: 600 1rem/1.4 var(--text); letter-spacing: 0; }
+.foot ul { padding: 0; list-style: none; }
+.foot li { break-inside: avoid; }
+.foot li a { display: inline-block; padding: 5px 0; color: var(--muted); text-decoration: none; line-height: 1.45; }
+.foot li a:hover { color: var(--ink); text-decoration: underline; }
+.foot .fine { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); max-width: none; }
+@media (max-width: 860px) {
+    .foot-cols > div { grid-column: span 6; }
+    .foot-cols > .wide { grid-column: 1 / -1; }
+}
+@media (max-width: 520px) { .foot-cols > .wide ul { columns: 1; } .foot li a { padding: 8px 0; } }
+
+/* ------------------------------------------------------ Parts of a page */
+
+.part { padding-block: clamp(56px, 8.5vw, 108px); }
+.part + .part:not(.tint, .field) { padding-top: 0; }
+.tint { background: var(--tint); }
+.tint + .part:not(.tint, .field) { padding-top: clamp(56px, 8.5vw, 108px); }
+.field { background: var(--field); color: #fff; }
+.intro { max-width: 46rem; }
+.intro > * + * { margin-top: 18px; }
+.lead { font-size: clamp(1.0938rem, 1.6vw, 1.25rem); line-height: 1.55; }
+.more { font-weight: 600; }
+.after { margin-top: 28px; }
+.part-end { padding-bottom: clamp(56px, 8.5vw, 108px); }
+.shot { margin-top: clamp(28px, 4vw, 48px); }
+.window { border-radius: 8px; box-shadow: 0 0 0 1px var(--edge), var(--shade); }
+picture { display: block; }
+figcaption { margin-top: 14px; font-size: .9375rem; line-height: 1.5; color: var(--muted); }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 6vw, 80px); align-items: start; }
+.two.middle { align-items: center; }
+.stack > * + * { margin-top: 20px; }
+.stack > .next { margin-top: clamp(48px, 6vw, 76px); }
+
+/* A name on the left, what it is on the right */
+.lines { margin-top: clamp(28px, 4vw, 44px); border-top: 1px solid var(--line); }
+.lines > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4px 32px; padding-block: 18px; border-bottom: 1px solid var(--line); }
+.lines dt { font-weight: 600; font-size: 1.0938rem; line-height: 1.5; }
+.lines dd { margin: 0; color: var(--muted); }
+.lines dd strong { color: var(--ink); font-weight: 600; }
+
+/* A title on the left, its text on the right */
+.pairs > section { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 14px 32px; padding-block: clamp(32px, 4vw, 48px); border-top: 1px solid var(--line); }
+.pairs > section:last-child { padding-bottom: 0; }
+.pairs h2 { font-size: clamp(1.4rem, 2.3vw, 1.75rem); }
+
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); }
+.facts > div { padding: 4px 24px; border-left: 1px solid var(--line); }
+.facts > div:first-child { padding-left: 0; border: 0; }
+.facts dt { font-size: .9375rem; color: var(--muted); }
+.facts dd { margin: 2px 0 0; font-size: .9375rem; line-height: 1.5; color: var(--muted); }
+.facts strong { display: block; margin-bottom: 4px; font: 600 1.375rem/1.25 var(--display); color: var(--ink); }
+
+.checks { padding: 0; list-style: none; }
+.checks li { position: relative; padding: 14px 0 14px 34px; border-bottom: 1px solid var(--line); }
+.checks li:first-child { border-top: 1px solid var(--line); }
+.checks li::before { content: ""; position: absolute; left: 6px; top: 1.45em; width: 14px; height: 7px; border: solid var(--link); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.checks.not li::before { width: 14px; height: 0; top: 1.72em; left: 5px; border-width: 0 0 2px; border-color: var(--muted); transform: none; }
+
+.questions { border-top: 1px solid var(--line); }
+.questions details { border-bottom: 1px solid var(--line); }
+.questions summary { position: relative; padding: 18px 44px 18px 0; font-weight: 600; font-size: 1.0938rem; line-height: 1.45; list-style: none; cursor: pointer; }
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary::after { content: ""; position: absolute; right: 10px; top: calc(18px + .45em); width: 9px; height: 9px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.questions details[open] summary::after { transform: translateY(5px) rotate(225deg); }
+.questions summary h3 { display: inline; font: inherit; }
+.questions .answer { max-width: 44rem; padding: 0 44px 22px 0; }
+.questions .answer > * + * { margin-top: 12px; }
+
+.reads { margin: 28px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.reads li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4px 32px; padding-block: 18px; border-bottom: 1px solid var(--line); }
+.reads a { font-weight: 600; font-size: 1.0938rem; line-height: 1.45; }
+.reads p { color: var(--muted); }
+
+.steps { margin: clamp(28px, 4vw, 48px) 0 0; padding: 0; list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px clamp(24px, 3.4vw, 44px); }
+.steps > li { counter-increment: step; display: flex; flex-direction: column; }
+.steps h3::before { content: counter(step) ". "; }
+.steps p { margin-top: 6px; color: var(--muted); }
+.steps .shot { margin-top: auto; padding-top: 20px; }
+@media (max-width: 860px) {
+    .two, .steps { grid-template-columns: minmax(0, 1fr); }
+    .steps { gap: 44px; }
+    .steps .window { max-width: 100%; }
+    .facts { grid-template-columns: 1fr 1fr; gap: 28px 0; }
+    .facts > div:nth-child(odd) { padding-left: 0; border: 0; }
+    .lines > div, .reads li, .pairs > section { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 420px) { .facts > div { padding: 0 0 0 16px; } .facts strong { font-size: 1.1875rem; } }
+
+/* ------------------------------------------------------------- Articles */
+
+.crumbs { padding-top: 26px; font-size: .9375rem; color: var(--muted); }
+.crumbs ol { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; padding: 0; list-style: none; }
+.crumbs li:not(:last-child)::after { content: "/"; margin-left: 8px; }
+.crumbs a { display: inline-block; padding: 4px 0; color: inherit; }
+.head { padding-block: clamp(20px, 3vw, 32px) clamp(36px, 5vw, 60px); }
+.top + main > .head { padding-top: clamp(40px, 6vw, 72px); }
+.head h1 { max-width: 22ch; font-size: clamp(2rem, 4vw, 3rem); }
+.head .lead { max-width: 44rem; margin-top: 22px; }
+.head .dated { margin-top: 18px; font-size: .9375rem; color: var(--muted); }
+.head .get { margin-top: 28px; }
+.article { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: clamp(32px, 6vw, 84px); padding-bottom: clamp(56px, 8vw, 100px); }
+.toc { position: sticky; top: 28px; align-self: start; font-size: .9375rem; line-height: 1.4; }
+.toc h2 { margin-bottom: 8px; font: 600 .9375rem/1.4 var(--text); letter-spacing: 0; }
+.toc ol { padding: 0; list-style: none; border-left: 1px solid var(--line); }
+.toc a { display: block; padding: 6px 0 6px 16px; color: var(--muted); text-decoration: none; }
+.toc a:hover { color: var(--ink); text-decoration: underline; }
+.prose > * { max-width: 44rem; }
+.prose > * + * { margin-top: 18px; }
+.prose > h2 { margin-top: 56px; font-size: clamp(1.45rem, 2.4vw, 1.85rem); scroll-margin-top: 24px; }
+.prose > h2:first-child { margin-top: 0; }
+.prose > h3 { margin-top: 34px; }
+.prose > h2 + *, .prose > h3 + * { margin-top: 12px; }
+.prose ul:not([class]), .prose ol:not([class]) { padding-left: 1.35em; }
+.prose ul:not([class]) > li + li, .prose ol:not([class]) > li + li { margin-top: 8px; }
+.prose li::marker { color: var(--muted); }
+.prose figure { margin-block: 32px; }
+.prose > .wider { max-width: none; }
+.note { padding: 18px 22px; background: var(--tint); border-radius: 6px; }
+.note > * + * { margin-top: 8px; }
+kbd { padding: 2px 6px; border: 1px solid var(--line); border-radius: 4px; background: var(--tint); font: .9em/1.4 var(--text); white-space: nowrap; }
+.code { font: 600 1.05em/1.4 var(--mono); white-space: nowrap; }
+mark { padding: 1px 5px; background: #ffe066; color: #16222e; }
+@media (max-width: 1020px) {
+    .article { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    .toc { position: static; max-width: 44rem; }
+    .toc a { padding-block: 9px; }
+}
+
+/* A table keeps its heads on the left when it has to slide */
+.table { overflow-x: auto; margin-block: 32px; border-block: 1px solid var(--line); }
+.table:focus-visible { outline-offset: -3px; }
+table { width: 100%; border-collapse: collapse; font-size: .9688rem; line-height: 1.5; }
+th, td { padding: 14px 18px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+tr:last-child > * { border-bottom: 0; }
+thead th { font-weight: 600; vertical-align: bottom; }
+tbody th { font-weight: 600; }
+td { color: var(--muted); }
+.versus { min-width: 880px; }
+.versus th:first-child { position: sticky; left: 0; width: 170px; background: var(--paper); }
+.versus .ours { background: var(--tint); color: var(--ink); }
+.versus .ours, .versus .ours + * { padding-left: 18px; }
+@media (max-width: 620px) {
+    .rows thead { position: absolute; clip-path: inset(50%); }
+    .rows tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .rows th, .rows td { display: block; padding: 0; border: 0; }
+    .rows td[data-of]::before { content: attr(data-of) " : "; color: var(--ink); }
+    .versus th:first-child { width: 118px; padding-right: 12px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+    .btn, .questions summary::after { transition: background-color .15s, transform .15s; }
+}
+@media print { .top, .foot, .toc, .get, .demo { display: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+<div class="wrap">
+<a class="logo" href="../" aria-label="RemoteCursor, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="glass" x="1" y="4" width="30" height="20" rx="2.2" fill="#1f6fb5"/><path class="metal" fill="#7a848e" d="M13 24h6v3h-6z"/><rect class="metal" x="8" y="27" width="16" height="2.5" rx="1.1" fill="#7a848e"/><path class="arrow" d="M10 6.5v13.43l3.13-2.85 2.11 4.69 2.21-1.01-2.12-4.51 4.24-.18z" fill="#fff" stroke="#123e66" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/></svg><span>RemoteCursor</span></a>
+<nav class="nav" aria-label="Menu"><a href="../fonctionnalites.html">Fonctionnalités</a><a href="../mode-d-emploi.html">Mode d’emploi</a><a href="../securite.html">Sécurité</a><a href="../comparatif.html">Comparatif</a><a href="../guides/">Guides</a><a href="../questions-frequentes.html">Questions</a></nav>
+<a class="btn small" href="https://apps.microsoft.com/detail/9p5qvx8n27qc?cid=site-bureau-a-distance-windows-11-famille" rel="noopener">Installer</a>
+<details class="menu"><summary>Menu</summary><nav class="nav" aria-label="Menu du téléphone"><a href="../fonctionnalites.html">Fonctionnalités</a><a href="../mode-d-emploi.html">Mode d’emploi</a><a href="../securite.html">Sécurité</a><a href="../comparatif.html">Comparatif</a><a href="../guides/">Guides</a><a href="../questions-frequentes.html">Questions</a><a class="btn" href="https://apps.microsoft.com/detail/9p5qvx8n27qc?cid=site-bureau-a-distance-windows-11-famille" rel="noopener">Installer</a></nav></details>
+</div>
+</header>
+<div class="wrap"><nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="../">Accueil</a></li><li><a href="../guides/">Guides</a></li><li aria-current="page">Bureau à distance et Windows 11 Famille</li></ol></nav></div>
+<main id="contenu">
+<div class="wrap head"><h1>Bureau à distance avec Windows 11 Famille</h1><p class="lead">Vous cherchez le Bureau à distance dans les Paramètres, et il refuse de s’activer. Ce n’est pas une panne : l’édition Famille n’y a pas droit. Il reste de bonnes solutions.</p><p class="dated">Mis à jour le <time datetime="2026-12-23">23 décembre 2026</time></p></div>
+<div class="wrap article"><nav class="toc" aria-labelledby="toc"><h2 id="toc">Sur cette page</h2><ol><li><a href="#ce-que-windows-famille-permet-et-ce-qu-il-ne-permet-pas">Ce que Windows Famille permet, et ce qu’il ne permet pas</a></li><li><a href="#verifier-votre-edition">Vérifier votre édition</a></li><li><a href="#quelqu-un-est-devant-le-pc-remotecursor">Quelqu’un est devant le PC : RemoteCursor</a></li><li><a href="#personne-n-est-devant-le-pc-chrome-remote-desktop">Personne n’est devant le PC : Chrome Remote Desktop</a></li><li><a href="#passer-a-windows-professionnel">Passer à Windows Professionnel</a></li><li><a href="#ce-qu-il-vaut-mieux-eviter">Ce qu’il vaut mieux éviter</a></li><li><a href="#en-deux-mots">En deux mots</a></li></ol></nav>
+<article class="prose"><h2 id="ce-que-windows-famille-permet-et-ce-qu-il-ne-permet-pas">Ce que Windows Famille permet, et ce qu’il ne permet pas</h2>
+<div class="table"><table class="rows">
+<thead><tr><th scope="col">Avec le Bureau à distance</th><th scope="col">Windows Famille</th><th scope="col">Windows Professionnel</th></tr></thead>
+<tbody>
+<tr><th scope="row">Se connecter à un autre PC</th><td data-of="Windows Famille">Oui</td><td data-of="Windows Professionnel">Oui</td></tr>
+<tr><th scope="row">Être contrôlé depuis un autre PC</th><td data-of="Windows Famille">Non</td><td data-of="Windows Professionnel">Oui</td></tr>
+</tbody>
+</table></div>
+<p>C’est donc l’édition du PC <strong>à contrôler</strong> qui compte. Celle du PC dont vous vous servez n’a pas d’importance. La règle est la même pour Windows 10.</p>
+
+<h2 id="verifier-votre-edition">Vérifier votre édition</h2>
+<p>Ouvrez Paramètres, « Système », puis, en bas de la liste, « Informations système » (« À propos » selon la version de Windows). L’édition est écrite sous « Spécifications de Windows » : « Windows 11 Famille » ou « Windows 11 Professionnel ».</p>
+
+<h2 id="quelqu-un-est-devant-le-pc-remotecursor">Quelqu’un est devant le PC : RemoteCursor</h2>
+<p>Si vous voulez dépanner une personne de la maison ou du bureau, vous n’avez pas besoin du Bureau à distance. RemoteCursor fonctionne avec toutes les éditions de Windows, des deux côtés. Et la personne voit ce que vous faites, alors que le Bureau à distance verrouille l’écran du PC contrôlé.</p>
+<ol>
+<li>Installez-le sur les deux PC.</li>
+<li>Reliez-les avec le code affiché par le premier.</li>
+<li>Choisissez « Prendre la main ». La personne accepte.</li>
+</ol>
+<figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/accord-sombre.webp 2x"><img class="window" src="../images/accord-clair.webp" srcset="../images/accord-clair.webp 2x" width="466" height="326" alt="Demande de prise en main de RemoteCursor sur un PC Windows Famille : Accepter, Montrer l’écran seulement ou Refuser" loading="lazy" decoding="async"></picture></figure>
+<div class="get"><a class="btn" href="https://apps.microsoft.com/detail/9p5qvx8n27qc?cid=site-bureau-a-distance-windows-11-famille" rel="noopener">Installer depuis le Microsoft Store</a><button class="btn" type="button" data-send hidden>M’envoyer le lien pour mon PC</button></div>
+<p>Sa limite : il faut quelqu’un devant l’autre PC, et les deux PC sur le même réseau.</p>
+
+<h2 id="personne-n-est-devant-le-pc-chrome-remote-desktop">Personne n’est devant le PC : Chrome Remote Desktop</h2>
+<p>Pour retrouver votre propre PC en Windows Famille quand vous n’êtes pas chez vous, le logiciel de Google est une solution gratuite. Il passe par Internet : le PC doit rester allumé et connecté. Choisissez un code long, puisqu’il ouvre votre ordinateur, et désinstallez le programme quand vous n’en avez plus besoin.</p>
+
+<h2 id="passer-a-windows-professionnel">Passer à Windows Professionnel</h2>
+<p>La mise à niveau est payante. Elle se justifie si vous vous connectez souvent à ce PC, ou si vous voulez aussi le chiffrement BitLocker et les outils d’entreprise.</p>
+<ol>
+<li>Ouvrez Paramètres, « Système », puis « Activation ».</li>
+<li>Dépliez « Mettre à niveau votre édition de Windows ».</li>
+<li>Choisissez « Ouvrir le Store » pour l’acheter, ou « Modifier » si vous avez déjà une clé de produit.</li>
+</ol>
+<p>Vos fichiers et vos programmes restent en place. Le PC redémarre à la fin.</p>
+
+<h2 id="ce-qu-il-vaut-mieux-eviter">Ce qu’il vaut mieux éviter</h2>
+<p>Des outils et des tutoriels promettent d’« activer » le Bureau à distance dans Windows Famille, en remplaçant ou en modifiant un composant de Windows. Nous le déconseillons :</p>
+<ul>
+<li>une mise à jour de Windows suffit à tout casser ;</li>
+<li>les antivirus signalent souvent ces outils, et vous demander de désactiver le vôtre n’est jamais bon signe ;</li>
+<li>vous confiez la porte d’entrée de votre PC à un fichier dont vous ne connaissez pas l’auteur.</li>
+</ul>
+
+<h2 id="en-deux-mots">En deux mots</h2>
+<ul>
+<li>Dépanner quelqu’un sur le même réseau : <a href="../">RemoteCursor</a>.</li>
+<li>Dépanner quelqu’un par Internet : <a href="../guides/aider-un-proche-avec-son-ordinateur.html#a-distance-l-assistance-rapide-de-windows">l’Assistance rapide de Windows</a>, qui marche aussi avec l’édition Famille.</li>
+<li>Retrouver son propre PC : Chrome Remote Desktop, ou Windows Professionnel.</li>
+</ul>
+</article></div>
+<section class="part tint"><div class="wrap"><h2 id="a-lire-aussi">À lire aussi</h2><ul class="reads">
+<li><a href="../guides/controler-un-pc-depuis-un-autre-pc.html">Contrôler un PC depuis un autre PC</a><p>Quatre méthodes gratuites, selon l’endroit où se trouve l’autre PC et s’il y a quelqu’un devant.</p></li>
+<li><a href="../comparatif.html">Quel logiciel choisir</a><p>RemoteCursor face à l’Assistance rapide, au Bureau à distance, à TeamViewer, AnyDesk, Chrome et RustDesk.</p></li>
+<li><a href="../guides/prise-en-main-a-distance-sans-internet.html">Prendre la main sans Internet</a><p>Ce qui fonctionne sur un réseau local quand Internet est en panne, absent ou interdit.</p></li>
+</ul></div></section>
+<section class="part field last">
+<div class="wrap two middle">
+<div class="stack"><h2>Installez RemoteCursor sur les deux PC</h2>
+<p class="lead">Le premier affiche un code, le second le saisit. C’est tout ce qu’il y a à régler.</p></div>
+<div><div class="get"><a class="btn light" href="https://apps.microsoft.com/detail/9p5qvx8n27qc?cid=site-bureau-a-distance-windows-11-famille" rel="noopener">Installer depuis le Microsoft Store</a><button class="btn light" type="button" data-send hidden>M’envoyer le lien pour mon PC</button></div>
+<p class="fine">Gratuit, en français, sans compte. Windows 10 (version 2004 ou plus récente) ou Windows 11, 64 bits.</p></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div class="foot-cols">
+<div><h2>Le programme</h2><ul><li><a href="../fonctionnalites.html">Fonctionnalités</a></li><li><a href="../mode-d-emploi.html">Mode d’emploi</a></li><li><a href="../securite.html">Sécurité</a></li><li><a href="../comparatif.html">Quel logiciel choisir</a></li><li><a href="../questions-frequentes.html">Questions fréquentes</a></li></ul></div>
+<div class="wide"><h2>Guides</h2><ul><li><a href="../guides/controler-un-pc-depuis-un-autre-pc.html">Contrôler un PC depuis un autre PC</a></li><li><a href="../guides/prise-en-main-a-distance-sans-internet.html">Prendre la main sans Internet</a></li><li><a href="../guides/voir-l-ecran-d-un-autre-pc.html">Voir l’écran d’un autre PC</a></li><li><a href="../guides/bureau-a-distance-windows-11-famille.html">Bureau à distance et Windows 11 Famille</a></li><li><a href="../guides/transferer-des-fichiers-entre-deux-pc.html">Transférer des fichiers entre deux PC</a></li><li><a href="../guides/surveiller-les-pc-d-un-petit-reseau.html">Surveiller les PC d’un petit réseau</a></li><li><a href="../guides/aider-un-proche-avec-son-ordinateur.html">Aider un proche avec son ordinateur</a></li><li><a href="../guides/arnaque-prise-en-main-a-distance.html">Arnaque à la prise en main à distance</a></li></ul></div>
+<div><h2>Informations</h2><ul><li><a href="../confidentialite.html">Confidentialité</a></li><li><a href="../mentions-legales.html">Mentions légales</a></li><li><a href="mailto:contact@remotecursor.net">Nous écrire</a></li></ul></div>
+</div>
+<p class="fine">RemoteCursor est édité par NathaInteractive. Windows et Microsoft Store sont des marques de Microsoft. Les autres noms cités appartiennent à leurs propriétaires, avec qui ce site n’a pas de lien.</p>
+</div>
+</footer>
+<script>
+(() => {
+    'use strict';
+    // Opened from a folder instead of the web, a link to a folder needs the name of its page
+    if (location.protocol === 'file:') {
+        for (const a of document.querySelectorAll('a[href$="/"]')) {
+            if (!/^https?:/.test(a.getAttribute('href'))) a.setAttribute('href', a.getAttribute('href') + 'index.html');
+        }
+    }
+
+    // The program is for a PC: from a phone, its address can be sent there
+    if (/Android|iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+        const address = new URL('/', document.querySelector('link[rel="canonical"]')?.href ?? location.href).href;
+        for (const button of document.querySelectorAll('[data-send]')) {
+            button.hidden = false;
+            button.addEventListener('click', async () => {
+                try {
+                    if (navigator.share) return void await navigator.share({ title: 'RemoteCursor', url: address });
+                    await navigator.clipboard.writeText(address);
+                    button.textContent = 'Lien copié';
+                } catch { /* closed without sending */ }
+            });
+        }
+    }
+
+    // The menu of narrow screens closes like any other
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', e => { if (menu?.open && !menu.contains(e.target)) menu.open = false; });
+    document.addEventListener('keydown', e => {
+        if (e.key !== 'Escape' || !menu?.open) return;
+        menu.open = false;
+        menu.querySelector('summary').focus();
+    });
+})();
+</script>
+</body>
+</html>
