@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://remotecursor.net/images/remotecursor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Prenez la main sur un autre PC du réseau : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
+<meta property="og:image:alt" content="Prenez la main sur un autre PC : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -32,7 +32,7 @@
    "isPartOf": {
     "@id": "https://remotecursor.net/#site"
    },
-   "dateModified": "2026-12-23"
+   "dateModified": "2026-12-26"
   },
   {
    "@type": "BreadcrumbList",
@@ -359,15 +359,15 @@ td { color: var(--muted); }
 <div class="wrap"><nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="./">Accueil</a></li><li aria-current="page">Comparatif</li></ol></nav></div>
 <main id="contenu">
 <div class="wrap head"><h1>Quel logiciel de prise en main à distance choisir ?</h1>
-<p class="lead">Cela dépend surtout de deux choses : où se trouve l’autre PC, et s’il y a quelqu’un devant. Voici sept solutions, ce qu’elles coûtent, et le cas où chacune est la bonne.</p>
+<p class="lead">Cela dépend surtout d’une chose : y a-t-il quelqu’un devant l’autre PC ? Voici sept solutions, ce qu’elles coûtent, et le cas où chacune est la bonne.</p>
 <p class="dated">Informations relues sur les sites officiels le <time datetime="2026-12-23">23 décembre 2026</time></p></div>
 
 <section class="part tint">
 <div class="wrap">
 <h2 id="la-reponse-courte">La réponse courte</h2>
 <dl class="lines">
-<div><dt>L’autre PC est dans la même maison ou le même bureau</dt><dd><strong>RemoteCursor.</strong> Rien ne passe par Internet, et il n’y a pas de compte à créer.</dd></div>
-<div><dt>La personne est ailleurs, devant son PC</dt><dd><strong>L’Assistance rapide</strong> de Microsoft. Elle est gratuite.</dd></div>
+<div><dt>Vous aidez de temps en temps la même personne</dt><dd><strong>RemoteCursor.</strong> Un code relie les deux PC une fois pour toutes, où qu’ils soient, et il n’y a pas de compte à créer.</dd></div>
+<div><dt>Vous dépannez quelqu’un une seule fois, sans rien installer</dt><dd><strong>L’Assistance rapide</strong> de Microsoft, gratuite elle aussi.</dd></div>
 <div><dt>C’est votre propre PC, sans personne devant</dt><dd><strong>Le Bureau à distance</strong>, si ce PC est en Windows Professionnel. Sinon, Chrome Remote Desktop.</dd></div>
 <div><dt>Vous dépannez des clients, partout, sur tous les systèmes</dt><dd><strong>TeamViewer ou AnyDesk</strong>, avec une licence.</dd></div>
 </dl>
@@ -381,8 +381,8 @@ td { color: var(--muted); }
 <thead><tr><th scope="col"><span class="sr">Critère</span></th><th scope="col" class="ours">RemoteCursor</th><th scope="col">Assistance rapide</th><th scope="col">Bureau à distance</th><th scope="col">TeamViewer</th><th scope="col">AnyDesk</th><th scope="col">Chrome Remote Desktop</th><th scope="col">RustDesk</th></tr></thead>
 <tbody>
 <tr><th scope="row">Prix</th><td class="ours">Gratuit, au travail aussi</td><td>Gratuit</td><td>Compris dans Windows Professionnel</td><td>Gratuit chez soi, payant au travail</td><td>Gratuit chez soi, payant au travail</td><td>Gratuit</td><td>Gratuit, code ouvert</td></tr>
-<tr><th scope="row">Sur le même réseau, sans Internet</th><td class="ours">Oui</td><td>Non</td><td>Oui</td><td>Oui, à activer dans les réglages</td><td>Non précisé</td><td>Non</td><td>Oui, à activer dans les réglages</td></tr>
-<tr><th scope="row">À travers Internet</th><td class="ours">Seulement avec un VPN</td><td>Oui</td><td>Avec un VPN, de préférence</td><td>Oui</td><td>Oui</td><td>Oui</td><td>Oui</td></tr>
+<tr><th scope="row">Sur le même réseau, sans Internet</th><td class="ours">Non</td><td>Non</td><td>Oui</td><td>Oui, à activer dans les réglages</td><td>Non précisé</td><td>Non</td><td>Oui, à activer dans les réglages</td></tr>
+<tr><th scope="row">À travers Internet</th><td class="ours">Oui</td><td>Oui</td><td>Avec un VPN, de préférence</td><td>Oui</td><td>Oui</td><td>Oui</td><td>Oui</td></tr>
 <tr><th scope="row">Prendre la main sur un Windows Famille</th><td class="ours">Oui</td><td>Oui</td><td>Non</td><td>Oui</td><td>Oui</td><td>Oui</td><td>Oui</td></tr>
 <tr><th scope="row">En l’absence de la personne</th><td class="ours">Non, jamais</td><td>Non</td><td>Oui</td><td>Oui, avec TeamViewer Host</td><td>Oui, avec un mot de passe</td><td>Oui, pour ses propres PC</td><td>Oui, avec un mot de passe</td></tr>
 <tr><th scope="row">Mac, Linux, téléphones</th><td class="ours">Non</td><td>Non</td><td>Pour se connecter à un PC, depuis un Mac ou un téléphone</td><td>Mac et téléphones ; Linux avec l’ancienne version</td><td>Mac, Linux, Android</td><td>Mac et Linux ; téléphones pour se connecter</td><td>Mac, Linux, Android ; iPhone pour se connecter</td></tr>
@@ -396,16 +396,16 @@ td { color: var(--muted); }
 <div class="wrap pairs">
 <section><h2 id="remotecursor">RemoteCursor</h2>
 <div class="prose">
-<p>Pour aider quelqu’un qui est sur le même réseau que vous : à l’étage, dans le bureau d’à côté, dans l’atelier. Un code relie les deux PC une fois pour toutes. Ensuite, les PC restent dans votre liste, avec leur état : disque presque plein, mémoire saturée, demande d’aide.</p>
-<p><strong>Ne le prenez pas</strong> si la personne habite ailleurs, si personne n’est devant le PC, ou si l’un des deux n’est pas sous Windows.</p>
+<p>Pour aider quelqu’un que vous connaissez : à l’étage, dans le bureau d’à côté, ou à l’autre bout du monde. Un code relie les deux PC une fois pour toutes, et ils se retrouvent ensuite tout seuls. Les PC reliés restent dans votre liste, avec leur état : disque presque plein, mémoire saturée, demande d’aide.</p>
+<p><strong>Ne le prenez pas</strong> si personne n’est devant l’autre PC, si l’un des deux n’a pas Internet, ou s’il n’est pas sous Windows.</p>
 <p><a class="more" href="fonctionnalites.html">Ce que fait RemoteCursor</a></p>
 </div></section>
 
 <section><h2 id="l-assistance-rapide-de-windows">L’Assistance rapide de Windows</h2>
 <div class="prose">
 <p>C’est l’outil de Microsoft pour dépanner quelqu’un par Internet. La personne qui aide se connecte avec un compte Microsoft et donne un code à 6 chiffres ; l’autre le saisit, sans compte, puis accepte. Le code change à chaque fois, et il n’y a pas de liste de PC.</p>
-<p><strong>Prenez-la</strong> pour un parent ou un ami qui habite loin. Les deux PC doivent avoir accès à Internet : sans lui, elle ne fonctionne pas, même entre deux PC de la même pièce.</p>
-<p><a class="more" href="guides/aider-un-proche-avec-son-ordinateur.html#a-distance-l-assistance-rapide-de-windows">S’en servir, pas à pas</a></p>
+<p><strong>Prenez-la</strong> pour un dépannage unique, quand vous ne voulez rien installer. Elle est déjà dans Windows, ou dans le Microsoft Store.</p>
+<p><a class="more" href="guides/aider-un-proche-avec-son-ordinateur.html#sans-rien-installer-l-assistance-rapide-de-windows">S’en servir, pas à pas</a></p>
 </div></section>
 
 <section><h2 id="le-bureau-a-distance-de-windows">Le Bureau à distance de Windows</h2>
@@ -417,8 +417,8 @@ td { color: var(--muted); }
 
 <section><h2 id="une-alternative-a-teamviewer-et-anydesk">Une alternative à TeamViewer et AnyDesk ?</h2>
 <div class="prose">
-<p>Ces deux-là font bien plus : ils traversent Internet, marchent sur presque tous les systèmes et permettent l’accès sans personne sur place. Leur version gratuite est réservée à un usage personnel. Aider un collègue ou un client demande une licence.</p>
-<p>RemoteCursor les remplace dans un cas précis : <strong>dépanner des PC Windows sur un même réseau</strong>, chez soi ou dans une petite entreprise, sans abonnement ni compte. Pour le reste, gardez-les.</p>
+<p>Ces deux-là font bien plus : ils marchent sur presque tous les systèmes et permettent l’accès sans personne sur place. Leur version gratuite est réservée à un usage personnel. Aider un collègue ou un client demande une licence.</p>
+<p>RemoteCursor les remplace dans un cas précis : <strong>dépanner des PC Windows, avec quelqu’un devant</strong>, chez des proches ou dans une petite entreprise, sans abonnement ni compte. Pour le reste, gardez-les.</p>
 </div></section>
 
 <section><h2 id="chrome-remote-desktop-et-rustdesk">Chrome Remote Desktop et RustDesk</h2>
@@ -453,7 +453,7 @@ td { color: var(--muted); }
 </section>
 
 <section class="part tint"><div class="wrap"><h2 id="a-lire-aussi">À lire aussi</h2><ul class="reads">
-<li><a href="guides/controler-un-pc-depuis-un-autre-pc.html">Contrôler un PC depuis un autre PC</a><p>Quatre méthodes gratuites, selon l’endroit où se trouve l’autre PC et s’il y a quelqu’un devant.</p></li>
+<li><a href="guides/controler-un-pc-depuis-un-autre-pc.html">Contrôler un PC depuis un autre PC</a><p>Quatre méthodes gratuites, selon qu’il y a ou non quelqu’un devant l’autre PC.</p></li>
 <li><a href="guides/bureau-a-distance-windows-11-famille.html">Bureau à distance et Windows 11 Famille</a><p>Pourquoi l’option manque dans Windows Famille, et ce qu’on peut faire à la place.</p></li>
 <li><a href="guides/prise-en-main-a-distance-sans-internet.html">Prendre la main sans Internet</a><p>Ce qui fonctionne sur un réseau local quand Internet est en panne, absent ou interdit.</p></li>
 </ul></div></section>

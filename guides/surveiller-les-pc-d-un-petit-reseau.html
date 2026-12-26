@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://remotecursor.net/images/remotecursor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Prenez la main sur un autre PC du réseau : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
+<meta property="og:image:alt" content="Prenez la main sur un autre PC : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -32,7 +32,7 @@
    "isPartOf": {
     "@id": "https://remotecursor.net/#site"
    },
-   "dateModified": "2026-12-23",
+   "dateModified": "2026-12-26",
    "headline": "Surveiller les PC d'un petit réseau",
    "datePublished": "2026-12-23",
    "author": {
@@ -376,7 +376,7 @@ td { color: var(--muted); }
 </header>
 <div class="wrap"><nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="../">Accueil</a></li><li><a href="../guides/">Guides</a></li><li aria-current="page">Surveiller les PC d’un petit réseau</li></ol></nav></div>
 <main id="contenu">
-<div class="wrap head"><h1>Surveiller les PC d’un petit réseau</h1><p class="lead">Dans une petite entreprise, une école ou une association, personne n’est informaticien à plein temps. L’essentiel est de voir venir la panne : un disque qui se remplit, une mémoire saturée, un PC qui ne répond plus.</p><p class="dated">Mis à jour le <time datetime="2026-12-23">23 décembre 2026</time></p></div>
+<div class="wrap head"><h1>Surveiller les PC d’un petit réseau</h1><p class="lead">Dans une petite entreprise, une école ou une association, personne n’est informaticien à plein temps. L’essentiel est de voir venir la panne : un disque qui se remplit, une mémoire saturée, un PC qui ne répond plus.</p><p class="dated">Mis à jour le <time datetime="2026-12-26">26 décembre 2026</time></p></div>
 <div class="wrap article"><nav class="toc" aria-labelledby="toc"><h2 id="toc">Sur cette page</h2><ol><li><a href="#ce-qui-merite-d-etre-surveille">Ce qui mérite d’être surveillé</a></li><li><a href="#le-faire-avec-remotecursor">Le faire avec RemoteCursor</a></li><li><a href="#que-faire-quand-un-avertissement-apparait">Que faire quand un avertissement apparaît</a></li><li><a href="#les-outils-deja-presents-dans-windows">Les outils déjà présents dans Windows</a></li><li><a href="#prevenez-les-personnes-concernees">Prévenez les personnes concernées</a></li><li><a href="#quand-il-faut-un-vrai-logiciel-de-supervision">Quand il faut un vrai logiciel de supervision</a></li></ol></nav>
 <article class="prose"><h2 id="ce-qui-merite-d-etre-surveille">Ce qui mérite d’être surveillé</h2>
 <div class="table"><table class="rows">
@@ -394,11 +394,12 @@ td { color: var(--muted); }
 <p>RemoteCursor sert à dépanner, et il affiche aussi l’état des PC reliés. Il n’y a pas de serveur à installer : votre PC suffit.</p>
 <ol>
 <li>Sur votre PC, installez RemoteCursor et choisissez « Aider quelqu’un ».</li>
-<li>Sur chacun des autres, installez-le, choisissez « Être aidé » et saisissez votre code. C’est le même pour tous.</li>
+<li>Sur chacun des autres, installez-le, choisissez « Être aidé » et saisissez le code affiché chez vous. Il change après chaque PC.</li>
 <li>Sur ces PC, cochez « Ouvrir RemoteCursor au démarrage de Windows ». Ils apparaîtront dans votre liste dès l’ouverture de la session.</li>
 </ol>
-<figure class="shot wider"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="../images/performances-etroit-sombre.webp" width="440" height="682"><source media="(max-width: 620px)" srcset="../images/performances-etroit-clair.webp" width="440" height="682"><source media="(prefers-color-scheme: dark)" srcset="../images/performances-sombre-1x.webp 1180w, ../images/performances-sombre.webp 2360w" sizes="(min-width: 1256px) 840px, (min-width: 860px) 66vw, 92vw"><img class="window" src="../images/performances-clair-1x.webp" srcset="../images/performances-clair-1x.webp 1180w, ../images/performances-clair.webp 2360w" sizes="(min-width: 1256px) 840px, (min-width: 860px) 66vw, 92vw" width="1180" height="644" alt="Le processeur, la mémoire, les disques et le réseau d’un PC du réseau, sur 24 heures, dans RemoteCursor" loading="lazy" decoding="async"></picture><figcaption>Dans la liste, un avertissement en toutes lettres signale les PC qui ont un problème, comme un disque plein.</figcaption></figure>
+<figure class="shot wider"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="../images/performances-etroit-sombre.webp" width="440" height="682"><source media="(max-width: 620px)" srcset="../images/performances-etroit-clair.webp" width="440" height="682"><source media="(prefers-color-scheme: dark)" srcset="../images/performances-sombre-1x.webp 1180w, ../images/performances-sombre.webp 2360w" sizes="(min-width: 1256px) 840px, (min-width: 860px) 66vw, 92vw"><img class="window" src="../images/performances-clair-1x.webp" srcset="../images/performances-clair-1x.webp 1180w, ../images/performances-clair.webp 2360w" sizes="(min-width: 1256px) 840px, (min-width: 860px) 66vw, 92vw" width="1180" height="644" alt="Le processeur, la mémoire, les disques et le réseau d’un PC relié, sur 24 heures, dans RemoteCursor" loading="lazy" decoding="async"></picture><figcaption>Dans la liste, un avertissement en toutes lettres signale les PC qui ont un problème, comme un disque plein.</figcaption></figure>
 <p>Vous êtes averti quand un disque ou la mémoire atteint 90 %, et quand un processeur reste saturé. Les mesures remontent à sept jours : assez pour voir si un disque se remplit peu à peu ou d’un coup.</p>
+<p>Les mesures arrivent toutes les 5 minutes, et toutes les 15 secondes quand vous ouvrez la page d’un PC. Elles passent par Internet : un portable qui quitte le bureau reste suivi.</p>
 <p>Et quand il faut intervenir, vous <a href="../mode-d-emploi.html#prendre-la-main">prenez la main</a> depuis la même fenêtre, avec l’accord de la personne.</p>
 <div class="get"><a class="btn" href="https://apps.microsoft.com/detail/9p5qvx8n27qc?cid=site-surveiller-les-pc-d-un-petit-reseau" rel="noopener">Installer depuis le Microsoft Store</a><button class="btn" type="button" data-send hidden>M’envoyer le lien pour mon PC</button></div>
 
@@ -418,11 +419,11 @@ td { color: var(--muted); }
 <p>Au travail, dites-le quand même clairement. En France, le Code du travail interdit de recueillir des informations sur un salarié par un moyen qu’on ne lui a pas fait connaître (article L1222-4). La <a href="https://www.cnil.fr/fr/les-outils-informatiques-au-travail" rel="noopener">CNIL explique ce qu’il faut indiquer</a>.</p>
 
 <h2 id="quand-il-faut-un-vrai-logiciel-de-supervision">Quand il faut un vrai logiciel de supervision</h2>
-<p>RemoteCursor ne vous convient plus si vous avez des serveurs, du matériel réseau à suivre, plusieurs sites, ou besoin d’être averti par e-mail la nuit. Il faut aussi que votre PC soit allumé pour recevoir les mesures. Des outils comme Zabbix ou PRTG sont faits pour cela. Ils demandent un serveur, et quelqu’un pour s’en occuper.</p>
+<p>RemoteCursor ne vous convient plus si vous avez des serveurs, du matériel réseau à suivre, des dizaines de PC sur plusieurs sites, ou besoin d’être averti par e-mail la nuit. Il faut aussi que votre PC soit allumé pour recevoir les mesures. Des outils comme Zabbix ou PRTG sont faits pour cela. Ils demandent un serveur, et quelqu’un pour s’en occuper.</p>
 </article></div>
 <section class="part tint"><div class="wrap"><h2 id="a-lire-aussi">À lire aussi</h2><ul class="reads">
 <li><a href="../fonctionnalites.html">Fonctionnalités</a><p>Contrôle, partage d’écran, fichiers, discussion, surveillance : le détail, avec les images du programme.</p></li>
-<li><a href="../guides/prise-en-main-a-distance-sans-internet.html">Prendre la main sans Internet</a><p>Ce qui fonctionne sur un réseau local quand Internet est en panne, absent ou interdit.</p></li>
+<li><a href="../guides/controler-un-pc-depuis-un-autre-pc.html">Contrôler un PC depuis un autre PC</a><p>Quatre méthodes gratuites, selon qu’il y a ou non quelqu’un devant l’autre PC.</p></li>
 <li><a href="../securite.html">Sécurité</a><p>L’accord, le bandeau, le chiffrement, et ce que RemoteCursor refuse de faire.</p></li>
 </ul></div></section>
 <section class="part field last">

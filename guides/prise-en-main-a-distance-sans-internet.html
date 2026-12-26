@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prise en main à distance sans Internet, en réseau local</title>
-<meta name="description" content="Contrôler un PC du même réseau sans connexion Internet : ce qui marche, ce qui ne marche pas, et la marche à suivre avec un logiciel gratuit pour Windows.">
+<meta name="description" content="Contrôler un PC du même réseau sans connexion Internet : ce qui marche, ce qui ne marche pas, et la marche à suivre avec le Bureau à distance de Windows.">
 <link rel="canonical" href="https://remotecursor.net/guides/prise-en-main-a-distance-sans-internet.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:site_name" content="RemoteCursor">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Prise en main à distance sans Internet, en réseau local">
-<meta property="og:description" content="Contrôler un PC du même réseau sans connexion Internet : ce qui marche, ce qui ne marche pas, et la marche à suivre avec un logiciel gratuit pour Windows.">
+<meta property="og:description" content="Contrôler un PC du même réseau sans connexion Internet : ce qui marche, ce qui ne marche pas, et la marche à suivre avec le Bureau à distance de Windows.">
 <meta property="og:url" content="https://remotecursor.net/guides/prise-en-main-a-distance-sans-internet.html">
 <meta property="og:image" content="https://remotecursor.net/images/remotecursor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Prenez la main sur un autre PC du réseau : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
+<meta property="og:image:alt" content="Prenez la main sur un autre PC : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -27,12 +27,12 @@
    "@id": "https://remotecursor.net/guides/prise-en-main-a-distance-sans-internet.html#page",
    "url": "https://remotecursor.net/guides/prise-en-main-a-distance-sans-internet.html",
    "name": "Prise en main à distance sans Internet, en réseau local",
-   "description": "Contrôler un PC du même réseau sans connexion Internet : ce qui marche, ce qui ne marche pas, et la marche à suivre avec un logiciel gratuit pour Windows.",
+   "description": "Contrôler un PC du même réseau sans connexion Internet : ce qui marche, ce qui ne marche pas, et la marche à suivre avec le Bureau à distance de Windows.",
    "inLanguage": "fr",
    "isPartOf": {
     "@id": "https://remotecursor.net/#site"
    },
-   "dateModified": "2026-12-23",
+   "dateModified": "2026-12-26",
    "headline": "Prendre la main sur un PC sans Internet",
    "datePublished": "2026-12-23",
    "author": {
@@ -43,7 +43,7 @@
    },
    "mainEntityOfPage": "https://remotecursor.net/guides/prise-en-main-a-distance-sans-internet.html",
    "image": [
-    "https://remotecursor.net/images/session-clair.webp"
+    "https://remotecursor.net/images/remotecursor.jpg"
    ]
   },
   {
@@ -376,38 +376,35 @@ td { color: var(--muted); }
 </header>
 <div class="wrap"><nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="../">Accueil</a></li><li><a href="../guides/">Guides</a></li><li aria-current="page">Prendre la main sans Internet</li></ol></nav></div>
 <main id="contenu">
-<div class="wrap head"><h1>Prendre la main sur un PC sans Internet</h1><p class="lead">La plupart des logiciels de prise en main passent par un serveur sur Internet, même quand les deux PC sont dans la même pièce. Sur un réseau local, on peut s’en passer.</p><p class="dated">Mis à jour le <time datetime="2026-12-23">23 décembre 2026</time></p></div>
-<div class="wrap article"><nav class="toc" aria-labelledby="toc"><h2 id="toc">Sur cette page</h2><ol><li><a href="#dans-quels-cas-c-est-utile">Dans quels cas c’est utile</a></li><li><a href="#ce-qui-marche-sans-internet-et-ce-qui-ne-marche-pas">Ce qui marche sans Internet, et ce qui ne marche pas</a></li><li><a href="#la-marche-a-suivre-avec-remotecursor">La marche à suivre avec RemoteCursor</a></li><li><a href="#un-reseau-ce-n-est-pas-internet">Un réseau, ce n’est pas Internet</a></li><li><a href="#si-les-deux-pc-ne-se-trouvent-pas">Si les deux PC ne se trouvent pas</a></li><li><a href="#et-entre-deux-batiments">Et entre deux bâtiments ?</a></li></ol></nav>
-<article class="prose"><h2 id="dans-quels-cas-c-est-utile">Dans quels cas c’est utile</h2>
-<ul>
-<li>Internet est en panne, et c’est justement pour cela qu’on vous appelle.</li>
-<li>Les PC n’ont pas Internet : atelier, salle de cours, stand, bateau, local sans abonnement.</li>
-<li>Vous ne voulez pas que l’image de l’écran passe par le serveur d’une autre société.</li>
-<li>La connexion est lente ou limitée. Sur le réseau local, elle n’est pas utilisée du tout.</li>
-</ul>
-
-<h2 id="ce-qui-marche-sans-internet-et-ce-qui-ne-marche-pas">Ce qui marche sans Internet, et ce qui ne marche pas</h2>
+<div class="wrap head"><h1>Prendre la main sur un PC sans Internet</h1><p class="lead">La plupart des logiciels de prise en main ont besoin d’Internet, même quand les deux PC sont dans la même pièce. Sur un réseau local, il existe quand même des solutions.</p><p class="dated">Mis à jour le <time datetime="2026-12-26">26 décembre 2026</time></p></div>
+<div class="wrap article"><nav class="toc" aria-labelledby="toc"><h2 id="toc">Sur cette page</h2><ol><li><a href="#ce-qui-marche-sans-internet-et-ce-qui-ne-marche-pas">Ce qui marche sans Internet, et ce qui ne marche pas</a></li><li><a href="#internet-est-seulement-en-panne-partagez-celui-d-un-telephone">Internet est seulement en panne ? Partagez celui d’un téléphone</a></li><li><a href="#la-marche-a-suivre-avec-le-bureau-a-distance">La marche à suivre avec le Bureau à distance</a></li><li><a href="#un-reseau-ce-n-est-pas-internet">Un réseau, ce n’est pas Internet</a></li><li><a href="#si-les-deux-pc-ne-se-trouvent-pas">Si les deux PC ne se trouvent pas</a></li><li><a href="#et-entre-deux-batiments">Et entre deux bâtiments ?</a></li></ol></nav>
+<article class="prose"><h2 id="ce-qui-marche-sans-internet-et-ce-qui-ne-marche-pas">Ce qui marche sans Internet, et ce qui ne marche pas</h2>
 <div class="table"><table class="rows">
 <thead><tr><th scope="col">Logiciel</th><th scope="col">Sans Internet, sur le même réseau</th></tr></thead>
 <tbody>
-<tr><th scope="row">RemoteCursor</th><td>Oui, sans réglage. Il est fait pour cela.</td></tr>
 <tr><th scope="row">Bureau à distance</th><td>Oui, si le PC à contrôler est en Windows Professionnel. L’écran sur place se verrouille.</td></tr>
 <tr><th scope="row">TeamViewer</th><td>Possible, après avoir autorisé les connexions du réseau local dans les options.</td></tr>
 <tr><th scope="row">RustDesk</th><td>Possible, après avoir activé l’accès direct par adresse.</td></tr>
+<tr><th scope="row">RemoteCursor</th><td>Non. Les deux PC se trouvent par Internet, même côte à côte.</td></tr>
 <tr><th scope="row">Assistance rapide</th><td>Non. Les deux PC doivent avoir accès à Internet.</td></tr>
 <tr><th scope="row">Chrome Remote Desktop</th><td>Non. Il lui faut une connexion des deux côtés.</td></tr>
 </tbody>
 </table></div>
 
-<h2 id="la-marche-a-suivre-avec-remotecursor">La marche à suivre avec RemoteCursor</h2>
-<ol>
-<li>Installez RemoteCursor sur les deux PC, depuis le Microsoft Store. C’est le seul moment où Internet est nécessaire : faites-le avant d’en avoir besoin.</li>
-<li>Sur votre PC, choisissez « Aider quelqu’un ». Un code de 10 caractères s’affiche.</li>
-<li>Sur l’autre, choisissez « Être aidé » et saisissez le code. Les deux PC sont reliés pour de bon.</li>
-<li>Dans votre liste, ouvrez l’autre PC et choisissez « Prendre la main ». La personne accepte.</li>
-</ol>
+<h2 id="internet-est-seulement-en-panne-partagez-celui-d-un-telephone">Internet est seulement en panne ? Partagez celui d’un téléphone</h2>
+<p>C’est le plus simple pour dépanner quelqu’un. Sur un téléphone, activez le partage de connexion, puis connectez les deux PC à son Wi-Fi. Les logiciels habituels fonctionnent de nouveau.</p>
+<p>Avec RemoteCursor, le forfait est à peine entamé : seuls de petits messages passent par Internet. Quand le téléphone laisse les deux PC se parler, l’image va directement de l’un à l’autre.</p>
 <div class="get"><a class="btn" href="https://apps.microsoft.com/detail/9p5qvx8n27qc?cid=site-prise-en-main-a-distance-sans-internet" rel="noopener">Installer depuis le Microsoft Store</a><button class="btn" type="button" data-send hidden>M’envoyer le lien pour mon PC</button></div>
-<figure class="shot wider"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="../images/session-etroit-sombre.webp" width="560" height="438"><source media="(max-width: 620px)" srcset="../images/session-etroit-clair.webp" width="560" height="438"><source media="(prefers-color-scheme: dark)" srcset="../images/session-sombre-1x.webp 1180w, ../images/session-sombre.webp 2360w" sizes="(min-width: 1256px) 840px, (min-width: 860px) 66vw, 92vw"><img class="window" src="../images/session-clair-1x.webp" srcset="../images/session-clair-1x.webp 1180w, ../images/session-clair.webp 2360w" sizes="(min-width: 1256px) 840px, (min-width: 860px) 66vw, 92vw" width="1180" height="735" alt="L’écran d’un autre PC du réseau local, affiché dans RemoteCursor avec la souris et le clavier" loading="lazy" decoding="async"></picture><figcaption>L’image va directement d’un PC à l’autre. La box ne fait que relier les câbles.</figcaption></figure>
+
+<h2 id="la-marche-a-suivre-avec-le-bureau-a-distance">La marche à suivre avec le Bureau à distance</h2>
+<p>Le PC à contrôler doit être en Windows Professionnel, Entreprise ou Éducation. Celui dont vous vous servez peut être en Windows Famille.</p>
+<ol>
+<li>Sur le PC à contrôler, ouvrez Paramètres, « Système », puis « Bureau à distance », et activez-le.</li>
+<li>Notez le nom de ce PC, écrit au même endroit.</li>
+<li>Sur le vôtre, cherchez « Connexion Bureau à distance » dans le menu Démarrer.</li>
+<li>Saisissez le nom du PC, puis « Se connecter », avec le nom et le mot de passe d’un compte de ce PC.</li>
+</ol>
+<p>Il sert à travailler sur l’autre PC, pas à dépanner quelqu’un : la personne sur place ne voit plus rien. Votre PC est en Windows Famille ? Voici <a href="../guides/bureau-a-distance-windows-11-famille.html">ce qui reste possible</a>.</p>
 
 <h2 id="un-reseau-ce-n-est-pas-internet">Un réseau, ce n’est pas Internet</h2>
 <p>Pour que deux PC se parlent, il suffit qu’un appareil les relie. Une box sans abonnement, un vieux routeur Wi-Fi ou un petit commutateur à quelques prises font très bien l’affaire. Branchez les deux PC dessus, ou connectez-les au même Wi-Fi, même si Windows affiche « Pas d’Internet ».</p>
@@ -418,16 +415,15 @@ td { color: var(--muted); }
 <li><strong>Un réseau « privé » ?</strong> Windows 11 classe tout nouveau réseau en « public » et bloque alors les autres PC. Chez vous ou au bureau, ouvrez Paramètres, « Réseau et Internet », le réseau connecté, puis « Type de profil réseau » et « Réseau privé ».</li>
 <li><strong>Un VPN allumé ?</strong> Il peut détourner tout le trafic. Coupez-le le temps d’essayer.</li>
 </ol>
-<p>Le mode d’emploi indique aussi <a href="../mode-d-emploi.html#l-autre-ordinateur-n-est-pas-trouve">comment saisir l’adresse de l’autre PC</a>.</p>
 
 <h2 id="et-entre-deux-batiments">Et entre deux bâtiments ?</h2>
-<p>Deux réseaux séparés ne se voient pas. Un VPN entre les deux les réunit, et RemoteCursor fonctionne alors comme si tout était au même endroit. Beaucoup d’entreprises en ont déjà un ; certaines box en proposent aussi un.</p>
-<p>Pour un dépannage de temps en temps, chez quelqu’un qui a Internet, l’<a href="../guides/aider-un-proche-avec-son-ordinateur.html#a-distance-l-assistance-rapide-de-windows">Assistance rapide de Windows</a> est plus simple.</p>
+<p>Deux réseaux séparés ne se voient pas. Sans Internet, il faut les relier : par un câble, une liaison Wi-Fi entre les deux bâtiments, ou le réseau privé de l’entreprise.</p>
+<p>Si les deux bâtiments ont Internet, c’est plus simple : <a href="../mode-d-emploi.html#relier-les-deux-pc">un code relie les deux PC avec RemoteCursor</a>, où qu’ils soient.</p>
 </article></div>
 <section class="part tint"><div class="wrap"><h2 id="a-lire-aussi">À lire aussi</h2><ul class="reads">
-<li><a href="../guides/controler-un-pc-depuis-un-autre-pc.html">Contrôler un PC depuis un autre PC</a><p>Quatre méthodes gratuites, selon l’endroit où se trouve l’autre PC et s’il y a quelqu’un devant.</p></li>
+<li><a href="../guides/controler-un-pc-depuis-un-autre-pc.html">Contrôler un PC depuis un autre PC</a><p>Quatre méthodes gratuites, selon qu’il y a ou non quelqu’un devant l’autre PC.</p></li>
+<li><a href="../guides/bureau-a-distance-windows-11-famille.html">Bureau à distance et Windows 11 Famille</a><p>Pourquoi l’option manque dans Windows Famille, et ce qu’on peut faire à la place.</p></li>
 <li><a href="../guides/transferer-des-fichiers-entre-deux-pc.html">Transférer des fichiers entre deux PC</a><p>Partage de proximité, dossier partagé, RemoteCursor ou disque USB, selon ce que vous envoyez.</p></li>
-<li><a href="../mode-d-emploi.html">Mode d’emploi</a><p>De l’installation à la première prise en main, avec les images, et les pannes les plus courantes.</p></li>
 </ul></div></section>
 <section class="part field last">
 <div class="wrap two middle">

@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://remotecursor.net/images/remotecursor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Prenez la main sur un autre PC du réseau : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
+<meta property="og:image:alt" content="Prenez la main sur un autre PC : l’écran de l’autre ordinateur, dans une fenêtre de RemoteCursor.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -32,7 +32,7 @@
    "isPartOf": {
     "@id": "https://remotecursor.net/#site"
    },
-   "dateModified": "2026-12-23",
+   "dateModified": "2026-12-26",
    "about": {
     "@id": "https://remotecursor.net/#programme"
    }
@@ -81,10 +81,10 @@
    "@id": "https://remotecursor.net/#programme",
    "name": "RemoteCursor",
    "url": "https://remotecursor.net/",
-   "description": "Voyez l'écran d'un autre PC et servez-vous de sa souris et de son clavier, avec l'accord de la personne. Gratuit, sans compte et sans Internet.",
+   "description": "Voyez l'écran d'un autre PC, où qu'il soit, et servez-vous de sa souris et de son clavier, avec l'accord de la personne. Gratuit, sans compte.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Windows 10 (version 2004 ou plus récente), Windows 11",
-   "softwareVersion": "1.0.0",
+   "softwareVersion": "1.2.0",
    "inLanguage": "fr",
    "isAccessibleForFree": true,
    "installUrl": "https://apps.microsoft.com/detail/9p5qvx8n27qc",
@@ -107,7 +107,7 @@
     "Partage d’écran",
     "Échange de fichiers et discussion",
     "Surveillance du processeur, de la mémoire, des disques et du réseau",
-    "Fonctionnement sur le réseau local, sans Internet"
+    "Liaison des deux PC par Internet avec un code, sans réglage de la box ni du pare-feu"
    ]
   }
  ]
@@ -441,7 +441,7 @@ td { color: var(--muted); }
 <p class="lead">Processeur, mémoire, disques et réseau de chaque PC relié, présentés comme dans le Gestionnaire des tâches de Windows.</p></div>
 <figure class="shot"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="images/performances-etroit-sombre.webp" width="440" height="682"><source media="(max-width: 620px)" srcset="images/performances-etroit-clair.webp" width="440" height="682"><source media="(prefers-color-scheme: dark)" srcset="images/performances-sombre-1x.webp 1180w, images/performances-sombre.webp 2360w" sizes="(min-width: 1256px) 1160px, 92vw"><img class="window" src="images/performances-clair-1x.webp" srcset="images/performances-clair-1x.webp 1180w, images/performances-clair.webp 2360w" sizes="(min-width: 1256px) 1160px, 92vw" width="1180" height="644" alt="Performances du PC de Louise dans RemoteCursor : processeur, mémoire, stockage et réseau, avec le graphique des dernières 24 heures" loading="lazy" decoding="async"></picture><figcaption>Le processeur du PC de Louise, sur 24 heures.</figcaption></figure>
 <dl class="lines">
-<div><dt>De 15 minutes à 7 jours</dt><dd>Les mesures arrivent toutes les trois secondes et sont gardées une semaine, sur votre PC.</dd></div>
+<div><dt>De 15 minutes à 7 jours</dt><dd>Une mesure arrive toutes les 15 secondes quand vous regardez ce PC, toutes les 5 minutes sinon. Tout est gardé une semaine, sur votre PC.</dd></div>
 <div><dt>Des avertissements en toutes lettres</dt><dd>Disque rempli à 90 % (« presque plein ») ou à 97 % (« plein »), mémoire occupée à 90 %, processeur saturé depuis plus de 30 secondes.</dd></div>
 <div><dt>La même chose des deux côtés</dt><dd>La personne aidée voit dans sa fenêtre les mesures qui vous sont transmises. Il n’y a rien d’autre : ni les programmes ouverts, ni les fichiers, ni les sites visités.</dd></div>
 </dl>
@@ -462,14 +462,28 @@ td { color: var(--muted); }
 </section>
 
 <section class="part">
+<div class="wrap">
+<div class="intro"><h2 id="aider-quelqu-un-ou-qu-il-soit">Aider quelqu’un, où qu’il soit</h2>
+<p class="lead">Un code relie les deux PC, une seule fois, qu’ils soient dans la même maison ou dans deux pays. Ensuite, ils se retrouvent tout seuls, par Internet.</p></div>
+<figure class="shot"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="images/ajouter-etroit-sombre.webp" width="440" height="464"><source media="(max-width: 620px)" srcset="images/ajouter-etroit-clair.webp" width="440" height="464"><source media="(prefers-color-scheme: dark)" srcset="images/ajouter-sombre-1x.webp 1180w, images/ajouter-sombre.webp 2360w" sizes="(min-width: 1256px) 1160px, 92vw"><img class="window" src="images/ajouter-clair-1x.webp" srcset="images/ajouter-clair-1x.webp 1180w, images/ajouter-clair.webp 2360w" sizes="(min-width: 1256px) 1160px, 92vw" width="1180" height="572" alt="La page « Ajouter un ordinateur » de RemoteCursor : les trois étapes et le code à donner à la personne, avec les boutons Copier et Nouveau code" loading="lazy" decoding="async"></picture><figcaption>Le code se donne au téléphone, par message, comme vous voulez. Il ne sert qu’une fois.</figcaption></figure>
+<dl class="lines">
+<div><dt>Rien à régler</dt><dd>Ni port à ouvrir sur la box, ni autorisation à donner dans le pare-feu de Windows. Il faut Internet des deux côtés, c’est tout.</dd></div>
+<div><dt>Directement d’un PC à l’autre</dt><dd>L’image, la souris et les fichiers ne font pas de détour par un serveur. Ils sont chiffrés, comme tout le reste.</dd></div>
+<div><dt>Si la connexion se coupe</dt><dd>Quand elle revient en quelques secondes, l’image et la main reviennent toutes seules.</dd></div>
+<div><dt>Quand le réseau s’y oppose</dt><dd>Certains réseaux d’entreprise, d’hôtel ou de téléphone empêchent cette liaison directe. La discussion fonctionne, l’écran ne s’affiche pas : RemoteCursor vous le dit.</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="part tint">
 <div class="wrap two">
 <div class="stack"><h2 id="ce-qu-il-ne-fait-pas">Ce qu’il ne fait pas</h2>
 <p>Autant le savoir avant d’installer. Si l’un de ces points vous gêne, un autre logiciel vous conviendra mieux.</p>
 <p><a class="more" href="comparatif.html">Quel logiciel choisir ?</a></p></div>
 <ul class="checks not">
-<li>Relier deux PC par Internet, sauf si un VPN les met sur le même réseau.</li>
 <li>Prendre la main en l’absence de la personne.</li>
 <li>Agir sur les fenêtres ouvertes en tant qu’administrateur, les demandes d’autorisation de Windows et l’écran de verrouillage.</li>
+<li>Fonctionner sans Internet.</li>
 <li>Transmettre le son.</li>
 <li>Fonctionner sur Mac, Linux ou téléphone.</li>
 </ul>
@@ -483,13 +497,12 @@ td { color: var(--muted); }
 <tbody>
 <tr><th scope="row">Prix</th><td>Gratuit, à la maison comme au travail</td></tr>
 <tr><th scope="row">Windows</th><td>Windows 10 version 2004 ou plus récente, Windows 11 ; 64 bits ; toutes les éditions, Famille comprise</td></tr>
-<tr><th scope="row">Réseau</th><td>Le même réseau local (câble ou Wi-Fi), ou deux réseaux reliés par un VPN</td></tr>
-<tr><th scope="row">Internet</th><td>Pour l’installation et les mises à jour seulement</td></tr>
-<tr><th scope="row">Ports</th><td>47600 en TCP et en UDP, sur le PC de la personne qui aide. La version du Store les autorise déjà dans le pare-feu de Windows sur les réseaux privés</td></tr>
+<tr><th scope="row">Internet</th><td>Nécessaire sur les deux PC, qui peuvent être n’importe où</td></tr>
+<tr><th scope="row">Ports</th><td>Aucun à ouvrir, ni sur la box, ni dans le pare-feu de Windows</td></tr>
 <tr><th scope="row">Compte</th><td>Aucun</td></tr>
 <tr><th scope="row">Composant utilisé</th><td>Microsoft Edge WebView2, déjà présent dans Windows 11 et dans les Windows 10 à jour</td></tr>
 <tr><th scope="row">Langue</th><td>Français</td></tr>
-<tr><th scope="row">Version</th><td>1.0.0</td></tr>
+<tr><th scope="row">Version</th><td>1.2.0</td></tr>
 <tr><th scope="row">Éditeur</th><td>NathaInteractive</td></tr>
 </tbody>
 </table></div>
